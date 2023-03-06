@@ -26,7 +26,7 @@ El artículo también detalla cómo se puede obtener la versión de CORSIKA con 
 
 Los autores del artículo validan la opción EFIELD de CORSIKA con simulaciones de cascadas atmosféricas en presencia de campos eléctricos en diferentes condiciones. Comparan los resultados de las simulaciones con mediciones experimentales y encuentran una buena concordancia. Además, realizan un análisis detallado de los efectos de los campos eléctricos en la cascada, incluyendo la distribución de energía y el perfil temporal de la cascada.
 
-**Sección 4. How to specify the Electric Field**
+### Sección 4. How to specify the Electric Field
 El texto se refiere a la subrutina elfield.c, que define la dependencia funcional de la intensidad del campo eléctrico en las coordenadas del espacio. Esta subrutina debe estar escrita en lenguaje C y se utiliza en conjunto con el programa CORSIKA para simular cascadas de partículas atmosféricas. El programa ofrece un ejemplo de subrutina con un campo eléctrico igual a cero como base para que el usuario pueda modelar su propio campo eléctrico.
 
 Para modificar la subrutina, solo se necesita un editor de texto. Al configurar e instalar el programa CORSIKA, se compilará automáticamente la subrutina elfield.c y se vinculará con el programa si se selecciona la opción EFIELD.
