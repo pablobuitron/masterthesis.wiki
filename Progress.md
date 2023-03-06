@@ -37,6 +37,15 @@ La subrutina elfield.c devuelve las componentes del vector de intensidad del cam
 
 Es importante tener en cuenta que el campo eléctrico en la atmósfera generalmente se debe a condiciones climáticas, tormentas eléctricas, etc. Por lo tanto, el campo eléctrico no se extiende a la estratosfera. Si se define un campo eléctrico en la subrutina elfield.c, el usuario es responsable de garantizar que no quede ninguna diferencia de potencial eléctrico entre la parte superior de la atmósfera (entrada de la partícula primaria en la atmósfera) y el nivel del suelo. Además, si el campo eléctrico se extiende hasta el borde de la atmósfera, se pueden producir procesos de avalancha irreales en las primeras etapas del desarrollo de la cascada debido a la ganancia de energía excesiva.
 
+### Sección 3. Modifications of the subroutine ELECTR.
+
+La subrutina ELECTR es una parte del código de CORSIKA que se encarga de calcular la cantidad de partículas secundarias producidas por la lluvia atmosférica en un punto determinado del espacio. Esta subrutina toma en cuenta la presencia de campos eléctricos atmosféricos y su influencia en la propagación de las partículas cargadas.
+
+La subrutina recibe las coordenadas x, y, y z del punto en el que se está calculando la cantidad de partículas secundarias y, con base en esto, se determina el valor de la componente eléctrica del campo en ese punto.
+
+Se menciona que la subrutina también toma en cuenta la curvatura de la Tierra y la altitud a la que se encuentra el punto en cuestión, ya que esto afecta la magnitud del campo eléctrico. Además, se indica que se deben tomar precauciones para evitar que se genere una diferencia de potencial eléctrico entre la atmósfera y la superficie terrestre, lo que podría generar efectos no realistas en la simulación.
+
+Finalmente, se menciona que la subrutina ELECTR debe ser modificada para incluir los efectos de los campos eléctricos atmosféricos y se proporcionan detalles técnicos sobre cómo hacerlo. En general, la sección 3 proporciona información detallada sobre cómo se implementó el cálculo de los campos eléctricos en el modelo de simulación CORSIKA.
 
 ## Paper relacionado:
 
