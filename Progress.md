@@ -26,6 +26,18 @@ El artículo también detalla cómo se puede obtener la versión de CORSIKA con 
 
 Los autores del artículo validan la opción EFIELD de CORSIKA con simulaciones de cascadas atmosféricas en presencia de campos eléctricos en diferentes condiciones. Comparan los resultados de las simulaciones con mediciones experimentales y encuentran una buena concordancia. Además, realizan un análisis detallado de los efectos de los campos eléctricos en la cascada, incluyendo la distribución de energía y el perfil temporal de la cascada.
 
+**Sección 4. How to specify the Electric Field**
+El texto se refiere a la subrutina elfield.c, que define la dependencia funcional de la intensidad del campo eléctrico en las coordenadas del espacio. Esta subrutina debe estar escrita en lenguaje C y se utiliza en conjunto con el programa CORSIKA para simular cascadas de partículas atmosféricas. El programa ofrece un ejemplo de subrutina con un campo eléctrico igual a cero como base para que el usuario pueda modelar su propio campo eléctrico.
+
+Para modificar la subrutina, solo se necesita un editor de texto. Al configurar e instalar el programa CORSIKA, se compilará automáticamente la subrutina elfield.c y se vinculará con el programa si se selecciona la opción EFIELD.
+
+Al llamar a la subrutina elfield.c desde la subrutina ELECTR, se transmiten las variables de entrada x, y, y z, que representan la posición en la que se calcularán las componentes del campo eléctrico. Las variables x e y se refieren a la intersección del eje de la cascada con el nivel más bajo de observación, mientras que el punto cero de la coordenada z se define en el nivel del mar.
+
+La subrutina elfield.c devuelve las componentes del vector de intensidad del campo eléctrico en V/cm. El usuario puede definir cualquier forma funcional de la dependencia de la intensidad del campo eléctrico en las coordenadas del espacio.
+
+Es importante tener en cuenta que el campo eléctrico en la atmósfera generalmente se debe a condiciones climáticas, tormentas eléctricas, etc. Por lo tanto, el campo eléctrico no se extiende a la estratosfera. Si se define un campo eléctrico en la subrutina elfield.c, el usuario es responsable de garantizar que no quede ninguna diferencia de potencial eléctrico entre la parte superior de la atmósfera (entrada de la partícula primaria en la atmósfera) y el nivel del suelo. Además, si el campo eléctrico se extiende hasta el borde de la atmósfera, se pueden producir procesos de avalancha irreales en las primeras etapas del desarrollo de la cascada debido a la ganancia de energía excesiva.
+
+
 ## Paper relacionado:
 
 Ya se han realizado simulaciones Monte Carlo de lluvias en presencia de campos eléctricos, el paper "Monte Carlo simulations of air showers in
