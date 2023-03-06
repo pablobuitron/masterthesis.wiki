@@ -12,7 +12,7 @@ El párrafo describe la opción EFIELD en CORSIKA, un software para simular las 
 
 
 
-## Paper relacionados:
+## Paper relacionado:
 La referencia [53] apunta al paper "Monte Carlo simulations of air showers in
 atmospheric electric fields" que se puede encontrar en: https://publikationen.bibliothek.kit.edu/1000028191
 
