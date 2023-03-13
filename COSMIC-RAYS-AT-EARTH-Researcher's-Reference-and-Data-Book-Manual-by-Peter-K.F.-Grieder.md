@@ -12,7 +12,7 @@ Al ingresar en la atmósfera, la radiación cósmica primaria interactúa con lo
 
 Los hadrones sufren pérdidas de energía debido a las interacciones fuertes en las colisiones con nucleones y núcleos al propagarse en un medio. Estas se caracterizan por la sección transversal hadrónica total.Estas se caracterizan por la sección transversal hadrónica total, $\sigma_{tot} = \sigma_{el} + \sigma_{inel}$, donde $\sigma_{el}$ y $\sigma_{inel}$ son las partes elástica e inelástica de la sección transversal total, respectivamente, y la inelasticidad, k. 
 
-Un hadrón con una energía inicial $E_0$, que experimenta n interacciones con una inelasticidad media, $<k>$, retendrá en promedio una energía, E, de $E = E_0(1- \<k\>)^n$.
+Un hadrón con una energía inicial $E_0$, que experimenta n interacciones con una inelasticidad media, $\<k\>$, retendrá en promedio una energía, E, de $E = E_0(1- \<k\>)^n$.
 
 Las colisiones iniciadas por nucleones $(p, n)$ y antinucleones $(\overline{p}, \overline{n})$ se caracterizan por un alto grado de elasticidad, $\eta$, definido como $\eta = (1-k)$, es decir, el nucleón o antinucleón incidente retiene en promedio una fracción relativamente grande (~50%) de su energía inicial al salir de una colisión, generalmente mucho más que cualquiera de las partículas secundarias. Esto se manifiesta en el llamado efecto de partícula líder. A energías cinéticas inferiores a ~100 GeV también se debe considerar la aniquilación de antinucleones.
 
