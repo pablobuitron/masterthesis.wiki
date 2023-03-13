@@ -25,3 +25,5 @@ El choque delante del remanente de supernova en expansión (SNR) se forma porque
 Además, la velocidad del choque de supernova es mucho mayor que la velocidad promedio de las nubes moleculares. Como resultado, la aceleración del choque es órdenes de magnitud más eficiente y correspondientemente mucho más rápida. El escenario de aceleración del choque fue sugerido a finales de la década de 1970 por Axford et al. (1977), Krymsky (1977), Bell (1978) y Blandford y Ostriker (1978). La predicción es para un espectro de rayos cósmicos E^2 plano en la aceleración en choques no relativistas y para un espectro E^2,2-2,3 más empinado en la aceleración en choques altamente relativistas.
 
 La energía máxima que una partícula cargada podría alcanzar se expresa como una función de la velocidad del choque y su extensión, y el valor del campo magnético promedio como Emax = ZeBrS, donde v es la velocidad del choque en términos de la velocidad de la luz, rS es el radio del choque, y Ze es la carga de la partícula.
+
+## 
