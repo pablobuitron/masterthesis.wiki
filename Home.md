@@ -12,7 +12,7 @@ La bibliografía de lo que se detalla aquí es la listada a continuación, para 
 [https://www.iap.kit.edu/corsika/70.php](https://www.iap.kit.edu/corsika/70.php)  
 [https://publikationen.bibliothek.kit.edu/1000028191](https://publikationen.bibliothek.kit.edu/1000028191)  
 [https://arxiv.org/pdf/0910.5268.pdf](https://arxiv.org/pdf/0910.5268.pdf)  
-[Ultrahigh energy cosmic rays](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.83.907) 
+[Ultrahigh energy cosmic rays](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.83.907)   
 Aún por revisar y resumir:   
 [https://www.researchgate.net/publication/331025216_Possible_New_Phenomenon_in_the_Atmosphere_Electric_Field_Intensity_Variations_that_is_Caused_by_the_Strong_Earthquake_Occurrences](https://www.researchgate.net/publication/331025216_Possible_New_Phenomenon_in_the_Atmosphere_Electric_Field_Intensity_Variations_that_is_Caused_by_the_Strong_Earthquake_Occurrences)  
 [https://www.mdpi.com/1424-8220/7/7/1108](https://www.mdpi.com/1424-8220/7/7/1108)  
