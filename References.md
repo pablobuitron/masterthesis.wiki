@@ -8,7 +8,7 @@ Coastal Alaska Earthquake, Occurred on 29 July 2021](https://www.ncbi.nlm.nih.go
 [Air Shower Simulation with CORSIKA in the Presence of Atmospheric Electric Fields](https://publikationen.bibliothek.kit.edu/1000028191)  
 [Monte Carlo simulations of air showers in atmospheric electric fields](https://arxiv.org/pdf/0910.5268.pdf)  
 [Ultrahigh energy cosmic rays](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.83.907)   
-Aún por revisar y resumir:   
+# Aún por revisar y resumir:   
 [Possible New Phenomenon in the Atmosphere Electric Field Intensity Variations that is Caused by the Strong Earthquake Occurrences](https://www.researchgate.net/publication/331025216_Possible_New_Phenomenon_in_the_Atmosphere_Electric_Field_Intensity_Variations_that_is_Caused_by_the_Strong_Earthquake_Occurrences)  
 [Monitoring of ULF (Ultra-Low-Frequency) Geomagnetic Variations Associated with Earthquakes](https://www.mdpi.com/1424-8220/7/7/1108)  
 [Electromagnetic Phenomena Related to Earthquake Prediction](https://www.abebooks.com/first-edition/Electromagnetic-Phenomena-Related-Earthquake-Prediction-HAYAKAWA/11476231477/bd)  
